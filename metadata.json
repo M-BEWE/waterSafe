@@ -1,0 +1,6 @@
+{
+  "name": "Water Safe",
+  "description": "Critical water safety updates and reporting for communities. Empowering citizens to monitor and report water quality issues in real-time.",
+  "requestFramePermissions": ["geolocation", "camera", "microphone"],
+  "majorCapabilities": []
+}

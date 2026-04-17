@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&family=Public+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-headline: "Lexend", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-primary: #005bbf;
+  --color-primary-container: #1a73e8;
+  --color-on-primary-container: #ffffff;
+  
+  --color-secondary: #1b6d24;
+  --color-secondary-container: #a0f399;
+  --color-on-secondary-container: #217128;
+
+  --color-tertiary: #b91a20;
+  --color-tertiary-container: #dd3635;
+  --color-error: #ba1a1a;
+
+  --color-surface: #fbf8fe;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f2f8;
+  --color-surface-container: #f0edf2;
+  --color-surface-container-high: #eae7ed;
+  --color-surface-container-highest: #e4e1e7;
+  
+  --color-on-surface: #1b1b1f;
+  --color-on-surface-variant: #414754;
+  --color-outline: #727785;
+  --color-outline-variant: #c1c6d6;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body antialiased transition-colors duration-300;
+  }
+  
+  .dark {
+    --color-surface: #121212;
+    --color-surface-container: #1e1e1e;
+    --color-surface-container-low: #252525;
+    --color-surface-container-high: #2c2c2c;
+    --color-surface-container-highest: #333333;
+    --color-on-surface: #e1e1e1;
+    --color-on-surface-variant: #a0a0a0;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 2.5rem;
+  z-index: 10;
+}
+
+.glass-badge {
+    background: rgba(160, 243, 153, 0.2);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(160, 243, 153, 0.3);
+}
